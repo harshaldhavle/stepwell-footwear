@@ -1,0 +1,2 @@
+const PromoBanner = ({ onShopClick }) => <section className="promo-section"><div className="container promo-inner"><p className="eyebrow">THE NEW SEASON IS HERE</p><h2>Step into<br /><em>something better.</em></h2><p>Discover our latest collection and find your perfect pair.</p><button className="button button-light" type="button" onClick={onShopClick}>Shop collection <span aria-hidden="true">↗</span></button><span className="promo-mark" aria-hidden="true">01<br />26</span></div></section>;
+export default PromoBanner;
